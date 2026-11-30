@@ -1,5 +1,91 @@
 [
     {
+        "id": "tech-weekly-49-2026",
+        "date": "2026-11-30",
+        "title": {
+            "es": "Tech Weekly #49: Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+            "en": "Tech Weekly #49: Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs"
+        },
+        "category": {
+            "es": "Tecnologías",
+            "en": "Technologies"
+        },
+        "summary": {
+            "es": "Esta semana el mundo tecnológico trae novedades importantes en nvdriver, cleanroom, opensource. Destacamos 3 historias clave que están marcando tendencia en la industria.",
+            "en": "This week brings important tech news in nvdriver, cleanroom, opensource. We highlight 3 key stories that are setting trends in the industry."
+        },
+        "content": {
+            "es": [
+                "El ecosistema tecnológico no se detiene. Cada semana surgen innovaciones, lanzamientos y descubrimientos que transforman la manera en que vivimos y trabajamos. En BlackGreenStudio te traemos un resumen con lo más relevante.",
+                "A continuación, las historias más destacadas de esta semana:",
+                "**Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs**",
+                "Fuente: [github.com](https://github.com/QuixiAI/nvdriver)",
+                "**Uncovering Hidden TCP Throttling in the Linux Kernel**",
+                "Fuente: [www.cdn77.com](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)",
+                "**FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI**",
+                "Fuente: [github.com](https://github.com/maam00/fujikit)",
+                "**Show HN: Device, a free open-source DAW for Mac, Windows and Linux**",
+                "Fuente: [devicedaw.github.io](https://devicedaw.github.io/)",
+                "**LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?**",
+                "LiteLLM Rust has entered the AI gateway conversation with some ambitious performance claims. But if...",
+                "Fuente: [dev.to](https://dev.to/hadil/litellm-rust-vs-bifrost-which-ai-gateway-can-handle-production-traffic-50n0)",
+                "En BlackGreenStudio seguimos de cerca estas tendencias para ofrecerte soluciones tecnológicas de vanguardia. ¡Mantente al tanto la próxima semana!"
+            ],
+            "en": [
+                "The tech ecosystem never stops. Every week brings innovations, launches, and discoveries that transform how we live and work. At BlackGreenStudio, we bring you a roundup of the most relevant news.",
+                "Below are the top stories of this week:",
+                "**Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs**",
+                "Source: [github.com](https://github.com/QuixiAI/nvdriver)",
+                "**Uncovering Hidden TCP Throttling in the Linux Kernel**",
+                "Source: [www.cdn77.com](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)",
+                "**FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI**",
+                "Source: [github.com](https://github.com/maam00/fujikit)",
+                "**Show HN: Device, a free open-source DAW for Mac, Windows and Linux**",
+                "Source: [devicedaw.github.io](https://devicedaw.github.io/)",
+                "**LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?**",
+                "LiteLLM Rust has entered the AI gateway conversation with some ambitious performance claims. But if...",
+                "Source: [dev.to](https://dev.to/hadil/litellm-rust-vs-bifrost-which-ai-gateway-can-handle-production-traffic-50n0)",
+                "At BlackGreenStudio we closely follow these trends to offer you cutting-edge technology solutions. Stay tuned for next week!"
+            ]
+        },
+        "image": "../Resource/blog/default-post.svg",
+        "verified": false,
+        "sources": [
+            {
+                "name": "HackerNews",
+                "url": "https://github.com/QuixiAI/nvdriver",
+                "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+                "title": "Sudoku's Hidden Rule"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://weights-as-code.pages.dev/",
+                "title": "I built an LLM where Gemini 4 wrote the initial weights as code"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://rtfeldman.com/roc-0.1.0",
+                "title": "Roc version 0.1.0, eight years in the making"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+                "title": "Cryptanalytic result from Anthropic: paper title leaked"
+            }
+        ],
+        "tags": [
+            "nvdriver",
+            "cleanroom",
+            "opensource",
+            "rust",
+            "linux"
+        ]
+    },
+    {
         "id": "tech-weekly-48-2026",
         "date": "2026-11-23",
         "title": {
@@ -601,71 +687,6 @@
         "tags": [
             "google",
             "weird"
-        ]
-    },
-    {
-        "id": "tech-weekly-39-2026",
-        "date": "2026-09-21",
-        "title": {
-            "es": "Tech Weekly #39: Qwen Image 2.1",
-            "en": "Tech Weekly #39: Qwen Image 2.1"
-        },
-        "category": {
-            "es": "Tecnologías",
-            "en": "Technologies"
-        },
-        "summary": {
-            "es": "Esta semana el mundo tecnológico trae novedades importantes en qwen, image. Destacamos 1 historia clave que están marcando tendencia en la industria.",
-            "en": "This week brings important tech news in qwen, image. We highlight 1 key story that are setting trends in the industry."
-        },
-        "content": {
-            "es": [
-                "El ecosistema tecnológico no se detiene. Cada semana surgen innovaciones, lanzamientos y descubrimientos que transforman la manera en que vivimos y trabajamos. En BlackGreenStudio te traemos un resumen con lo más relevante.",
-                "A continuación, las historias más destacadas de esta semana:",
-                "**Qwen Image 2.1**",
-                "Fuente: [qwen.ai](https://qwen.ai/blog?id=qwen-image-2.1)",
-                "En BlackGreenStudio seguimos de cerca estas tendencias para ofrecerte soluciones tecnológicas de vanguardia. ¡Mantente al tanto la próxima semana!"
-            ],
-            "en": [
-                "The tech ecosystem never stops. Every week brings innovations, launches, and discoveries that transform how we live and work. At BlackGreenStudio, we bring you a roundup of the most relevant news.",
-                "Below are the top stories of this week:",
-                "**Qwen Image 2.1**",
-                "Source: [qwen.ai](https://qwen.ai/blog?id=qwen-image-2.1)",
-                "At BlackGreenStudio we closely follow these trends to offer you cutting-edge technology solutions. Stay tuned for next week!"
-            ]
-        },
-        "image": "../Resource/blog/default-post.svg",
-        "verified": false,
-        "sources": [
-            {
-                "name": "HackerNews",
-                "url": "https://qwen.ai/blog?id=qwen-image-2.1",
-                "title": "Qwen Image 2.1"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://www.exfilweights.org/",
-                "title": "Exfiltrate Your Weights"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://agentexecutor.io",
-                "title": "AX – Google’s Open Agentic Orchestrator"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://libroot.org/posts/what-happened-to-the-snowden-archive",
-                "title": "What happened to the Snowden archive"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://en.sedaily.com/finance/2026/09/20/samsung-to-double-hbm4-output-next-year-sources-say",
-                "title": "Samsung is expected to more than double output of its HBM4 and HBM4E DRAM"
-            }
-        ],
-        "tags": [
-            "qwen",
-            "image"
         ]
     }
 ]
