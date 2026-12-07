@@ -1,5 +1,73 @@
 [
     {
+        "id": "tech-weekly-50-2026",
+        "date": "2026-12-07",
+        "title": {
+            "es": "Tech Weekly #50: Materia-UI: A Final Fantasy VII UI component library",
+            "en": "Tech Weekly #50: Materia-UI: A Final Fantasy VII UI component library"
+        },
+        "category": {
+            "es": "Tecnologías",
+            "en": "Technologies"
+        },
+        "summary": {
+            "es": "Esta semana el mundo tecnológico trae novedades importantes en materiaui, final, fantasy. Destacamos 1 historia clave que están marcando tendencia en la industria.",
+            "en": "This week brings important tech news in materiaui, final, fantasy. We highlight 1 key story that are setting trends in the industry."
+        },
+        "content": {
+            "es": [
+                "El ecosistema tecnológico no se detiene. Cada semana surgen innovaciones, lanzamientos y descubrimientos que transforman la manera en que vivimos y trabajamos. En BlackGreenStudio te traemos un resumen con lo más relevante.",
+                "A continuación, las historias más destacadas de esta semana:",
+                "**Materia-UI: A Final Fantasy VII UI component library**",
+                "Fuente: [www.materia-ui.com](https://www.materia-ui.com/)",
+                "En BlackGreenStudio seguimos de cerca estas tendencias para ofrecerte soluciones tecnológicas de vanguardia. ¡Mantente al tanto la próxima semana!"
+            ],
+            "en": [
+                "The tech ecosystem never stops. Every week brings innovations, launches, and discoveries that transform how we live and work. At BlackGreenStudio, we bring you a roundup of the most relevant news.",
+                "Below are the top stories of this week:",
+                "**Materia-UI: A Final Fantasy VII UI component library**",
+                "Source: [www.materia-ui.com](https://www.materia-ui.com/)",
+                "At BlackGreenStudio we closely follow these trends to offer you cutting-edge technology solutions. Stay tuned for next week!"
+            ]
+        },
+        "image": "../Resource/blog/default-post.svg",
+        "verified": false,
+        "sources": [
+            {
+                "name": "HackerNews",
+                "url": "https://www.materia-ui.com/",
+                "title": "Materia-UI: A Final Fantasy VII UI component library"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+                "title": "Critical Vulnerability Chain in TeamViewer Clients"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+                "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://news.ycombinator.com/item?id=50798828",
+                "title": "Thank You HN: Six Years of Mathematics"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+                "title": "So all software is free as in money now?"
+            }
+        ],
+        "tags": [
+            "materiaui",
+            "final",
+            "fantasy",
+            "component",
+            "library"
+        ]
+    },
+    {
         "id": "tech-weekly-49-2026",
         "date": "2026-11-30",
         "title": {
@@ -616,77 +684,6 @@
             "breach",
             "exposes",
             "peoples"
-        ]
-    },
-    {
-        "id": "tech-weekly-40-2026",
-        "date": "2026-09-28",
-        "title": {
-            "es": "Tech Weekly #40: Owed a billion dollars in Nvidia stock",
-            "en": "Tech Weekly #40: Owed a billion dollars in Nvidia stock"
-        },
-        "category": {
-            "es": "Tecnologías",
-            "en": "Technologies"
-        },
-        "summary": {
-            "es": "Esta semana el mundo tecnológico trae novedades importantes en owed, billion, dollars. Destacamos 2 historias clave que están marcando tendencia en la industria.",
-            "en": "This week brings important tech news in owed, billion, dollars. We highlight 2 key stories that are setting trends in the industry."
-        },
-        "content": {
-            "es": [
-                "El ecosistema tecnológico no se detiene. Cada semana surgen innovaciones, lanzamientos y descubrimientos que transforman la manera en que vivimos y trabajamos. En BlackGreenStudio te traemos un resumen con lo más relevante.",
-                "A continuación, las historias más destacadas de esta semana:",
-                "**Owed a billion dollars in Nvidia stock**",
-                "Fuente: [colo.to](https://colo.to/nvidia-stock-narrative.html)",
-                "**Vesting schedule: how 9,375 NVIDIA stock options became a $1B claim**",
-                "A vesting schedule dispute: NVIDIA's 1993 grant says the options vest in one year, its 1996 letter counted four. The missing 9,375 are now worth about $1B.",
-                "Fuente: [dev.to](https://dev.to/axrisi/vesting-schedule-how-9375-nvidia-stock-options-became-a-1b-claim-3h9k)",
-                "En BlackGreenStudio seguimos de cerca estas tendencias para ofrecerte soluciones tecnológicas de vanguardia. ¡Mantente al tanto la próxima semana!"
-            ],
-            "en": [
-                "The tech ecosystem never stops. Every week brings innovations, launches, and discoveries that transform how we live and work. At BlackGreenStudio, we bring you a roundup of the most relevant news.",
-                "Below are the top stories of this week:",
-                "**Owed a billion dollars in Nvidia stock**",
-                "Source: [colo.to](https://colo.to/nvidia-stock-narrative.html)",
-                "**Vesting schedule: how 9,375 NVIDIA stock options became a $1B claim**",
-                "A vesting schedule dispute: NVIDIA's 1993 grant says the options vest in one year, its 1996 letter counted four. The missing 9,375 are now worth about $1B.",
-                "Source: [dev.to](https://dev.to/axrisi/vesting-schedule-how-9375-nvidia-stock-options-became-a-1b-claim-3h9k)",
-                "At BlackGreenStudio we closely follow these trends to offer you cutting-edge technology solutions. Stay tuned for next week!"
-            ]
-        },
-        "image": "../Resource/blog/default-post.svg",
-        "verified": true,
-        "sources": [
-            {
-                "name": "HackerNews",
-                "url": "https://sancho.bearblog.dev/google-weird/",
-                "title": "When did Google get so weird?"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://colo.to/nvidia-stock-narrative.html",
-                "title": "Owed a billion dollars in Nvidia stock"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://fireworks.ai/blog/ember-1",
-                "title": "Ember-1"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/",
-                "title": "Self-Hosting on the Dark Web"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://blog.alexewerlof.com/p/coding-is-not-solved",
-                "title": "Coding Is Not Solved"
-            }
-        ],
-        "tags": [
-            "google",
-            "weird"
         ]
     }
 ]
