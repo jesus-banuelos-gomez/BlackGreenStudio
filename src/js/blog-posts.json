@@ -1,5 +1,73 @@
 [
     {
+        "id": "tech-weekly-52-2026",
+        "date": "2026-12-21",
+        "title": {
+            "es": "Tech Weekly #52: Not a great way for paying back what you learned from others",
+            "en": "Tech Weekly #52: Not a great way for paying back what you learned from others"
+        },
+        "category": {
+            "es": "Tecnologías",
+            "en": "Technologies"
+        },
+        "summary": {
+            "es": "Esta semana el mundo tecnológico trae novedades importantes en great, paying, back. Destacamos 1 historia clave que están marcando tendencia en la industria.",
+            "en": "This week brings important tech news in great, paying, back. We highlight 1 key story that are setting trends in the industry."
+        },
+        "content": {
+            "es": [
+                "El ecosistema tecnológico no se detiene. Cada semana surgen innovaciones, lanzamientos y descubrimientos que transforman la manera en que vivimos y trabajamos. En BlackGreenStudio te traemos un resumen con lo más relevante.",
+                "A continuación, las historias más destacadas de esta semana:",
+                "**Not a great way for paying back what you learned from others**",
+                "Fuente: [twitter.com](https://twitter.com/arthurmensch/status/2134902728568774739)",
+                "En BlackGreenStudio seguimos de cerca estas tendencias para ofrecerte soluciones tecnológicas de vanguardia. ¡Mantente al tanto la próxima semana!"
+            ],
+            "en": [
+                "The tech ecosystem never stops. Every week brings innovations, launches, and discoveries that transform how we live and work. At BlackGreenStudio, we bring you a roundup of the most relevant news.",
+                "Below are the top stories of this week:",
+                "**Not a great way for paying back what you learned from others**",
+                "Source: [twitter.com](https://twitter.com/arthurmensch/status/2134902728568774739)",
+                "At BlackGreenStudio we closely follow these trends to offer you cutting-edge technology solutions. Stay tuned for next week!"
+            ]
+        },
+        "image": "../Resource/blog/default-post.svg",
+        "verified": false,
+        "sources": [
+            {
+                "name": "HackerNews",
+                "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+                "title": "Not a great way for paying back what you learned from others"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://simmsreeve.com/blog/lucky/",
+                "title": "I hope Anthropic don’t bring an end to our luck"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://news.ycombinator.com/item?id=50977627",
+                "title": "Ask HN: What are your predictions for 2027?"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+                "title": "Mistral 5 Architecture Notes"
+            },
+            {
+                "name": "HackerNews",
+                "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+                "title": "Unexpected goal drift during use of an internal model"
+            }
+        ],
+        "tags": [
+            "great",
+            "paying",
+            "back",
+            "learned",
+            "others"
+        ]
+    },
+    {
         "id": "tech-weekly-51-2026",
         "date": "2026-12-15",
         "title": {
@@ -611,71 +679,6 @@
             "someone",
             "behind",
             "software"
-        ]
-    },
-    {
-        "id": "tech-weekly-42-2026",
-        "date": "2026-10-12",
-        "title": {
-            "es": "Tech Weekly #42: Fingerprints are the new cookies",
-            "en": "Tech Weekly #42: Fingerprints are the new cookies"
-        },
-        "category": {
-            "es": "Tecnologías",
-            "en": "Technologies"
-        },
-        "summary": {
-            "es": "Esta semana el mundo tecnológico trae novedades importantes en fingerprints, cookies. Destacamos 1 historia clave que están marcando tendencia en la industria.",
-            "en": "This week brings important tech news in fingerprints, cookies. We highlight 1 key story that are setting trends in the industry."
-        },
-        "content": {
-            "es": [
-                "El ecosistema tecnológico no se detiene. Cada semana surgen innovaciones, lanzamientos y descubrimientos que transforman la manera en que vivimos y trabajamos. En BlackGreenStudio te traemos un resumen con lo más relevante.",
-                "A continuación, las historias más destacadas de esta semana:",
-                "**Fingerprints are the new cookies**",
-                "Fuente: [royfish.dev](https://royfish.dev/fingerprints-are-the-new-cookies)",
-                "En BlackGreenStudio seguimos de cerca estas tendencias para ofrecerte soluciones tecnológicas de vanguardia. ¡Mantente al tanto la próxima semana!"
-            ],
-            "en": [
-                "The tech ecosystem never stops. Every week brings innovations, launches, and discoveries that transform how we live and work. At BlackGreenStudio, we bring you a roundup of the most relevant news.",
-                "Below are the top stories of this week:",
-                "**Fingerprints are the new cookies**",
-                "Source: [royfish.dev](https://royfish.dev/fingerprints-are-the-new-cookies)",
-                "At BlackGreenStudio we closely follow these trends to offer you cutting-edge technology solutions. Stay tuned for next week!"
-            ]
-        },
-        "image": "../Resource/blog/default-post.svg",
-        "verified": false,
-        "sources": [
-            {
-                "name": "HackerNews",
-                "url": "https://royfish.dev/fingerprints-are-the-new-cookies",
-                "title": "Fingerprints are the new cookies"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://nanolathe.gg",
-                "title": "Total Annihilation, rebuilt for modern computers"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://twitter.com/karpathy/status/2109361546505966046",
-                "title": "The gap in shared understanding of LLM capability is widening"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://research.meta.ai/blog/muse-wonder",
-                "title": "Muse Wonder"
-            },
-            {
-                "name": "HackerNews",
-                "url": "https://z.ai/blog/glm-legal",
-                "title": "GLM-Legal"
-            }
-        ],
-        "tags": [
-            "fingerprints",
-            "cookies"
         ]
     }
 ]
