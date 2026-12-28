@@ -15,6 +15,7 @@
     "lint:fix": "npx eslint src/ --ext .html,.js --fix",
     "format": "npx prettier --write \"src/**/*.{html,js,css}\"",
     "format:check": "npx prettier --check \"src/**/*.{html,js,css}\"",
+    "redirect:deploy": "npx firebase deploy --only hosting",
     "serve": "npx serve public"
   },
   "devDependencies": {
