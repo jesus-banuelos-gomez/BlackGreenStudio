@@ -103,6 +103,7 @@ var i18n = {
         'projects.prev': { es: 'Anterior', en: 'Previous' },
         'projects.next': { es: 'Siguiente', en: 'Next' },
         'projects.case-study': { es: 'Ver estudio de caso', en: 'View case study' },
+        'projects.open-project': { es: 'Usar proyecto', en: 'Use project' },
 
         'about.title': { es: 'Expertos en Transformación Digital', en: 'Digital Transformation Experts' },
         'about.desc': {

@@ -211,7 +211,10 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function loadBlog() {
-        fetch('../js/blog-posts.json?' + new Date().getTime())
+        var postsUrl = window.location.pathname.includes('/html/')
+            ? '../js/blog-posts.json'
+            : 'js/blog-posts.json';
+        fetch(postsUrl + '?' + new Date().getTime())
             .then(function (res) {
                 return res.json();
             })

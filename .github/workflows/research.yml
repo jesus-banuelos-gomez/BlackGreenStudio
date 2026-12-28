@@ -8,7 +8,7 @@ permissions:
   contents: write
 
 jobs:
-  research_and_deploy:
+  research:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,9 +25,3 @@ jobs:
           git add src/js/blog-posts.json
           git diff --cached --quiet || git commit -m "chore: weekly blog posts update"
           git push
-      - uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          repoToken: ${{ secrets.GITHUB_TOKEN }}
-          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_BLACKGREENSTUDIO }}
-          channelId: live
-          projectId: blackgreenstudio

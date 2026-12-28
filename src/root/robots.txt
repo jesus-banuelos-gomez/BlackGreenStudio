@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blackgreenstudio.web.app/sitemap.xml
+Sitemap: https://jesus-banuelos-gomez.github.io/BlackGreenStudio/sitemap.xml

@@ -16,3 +16,77 @@
     rel="stylesheet"
 />
 <link rel="icon" type="image/png" href="../Resource/logo.png" />
+<script>
+    /* Intercepción de anclas de la misma página: vive inline en el <head>
+       para que no dependa de la caché ni del momento de carga de menu.js.
+       Evita que cada clic en Servicios/Proyectos/etc. cree una entrada en
+       el historial; así "atrás" sale de la página en un solo paso. */
+    (function () {
+        function canonicalDoc(pathname) {
+            var last = pathname.split('/').pop().toLowerCase();
+            return last ? last.replace(/\.html$/i, '') : 'index';
+        }
+        document.addEventListener(
+            'click',
+            function (e) {
+                if (
+                    e.defaultPrevented ||
+                    e.button !== 0 ||
+                    e.metaKey ||
+                    e.ctrlKey ||
+                    e.shiftKey ||
+                    e.altKey
+                ) {
+                    return;
+                }
+                var node = e.target;
+                var link = null;
+                while (node && node !== document) {
+                    if (
+                        node.tagName === 'A' &&
+                        node.getAttribute('href') !== null
+                    ) {
+                        link = node;
+                        break;
+                    }
+                    node = node.parentNode;
+                }
+                if (!link || link.target === '_blank') return;
+
+                var href = link.getAttribute('href');
+                if (!href || href === '#') return;
+
+                var hashIndex = href.indexOf('#');
+                if (hashIndex === -1) return;
+
+                var basePath = href.slice(0, hashIndex);
+                var hash = href.slice(hashIndex + 1);
+                if (!hash) return;
+
+                var samePage = basePath === '';
+                if (!samePage) {
+                    try {
+                        var resolved = new URL(basePath, window.location.href);
+                        samePage =
+                            resolved.origin === window.location.origin &&
+                            canonicalDoc(resolved.pathname) ===
+                                canonicalDoc(window.location.pathname);
+                    } catch (err) {
+                        return;
+                    }
+                }
+                if (!samePage) return;
+
+                var target = document.getElementById(hash);
+                if (!target) return;
+
+                e.preventDefault();
+                /* 'auto' respeta el CSS: suave por defecto y sin animación
+                   si el usuario prefiere movimiento reducido. */
+                target.scrollIntoView({ behavior: 'auto', block: 'start' });
+                history.replaceState(null, '', '#' + hash);
+            },
+            true
+        );
+    })();
+</script>

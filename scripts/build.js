@@ -127,6 +127,33 @@ function copyRootFiles() {
     }
 }
 
+function createGitHubPagesRoutes() {
+    const indexSource = path.join(PUBLIC, 'html', 'index.html');
+    const blogSource = path.join(PUBLIC, 'html', 'blog.html');
+    const notFoundSource = path.join(PUBLIC, 'html', '404.html');
+
+    if (fs.existsSync(indexSource)) {
+        var indexContent = fs.readFileSync(indexSource, 'utf-8');
+        indexContent = indexContent.replace(/\.\.\/(css|js|Resource)\//g, '$1/');
+        fs.writeFileSync(path.join(PUBLIC, 'index.html'), indexContent);
+    }
+
+    if (fs.existsSync(blogSource)) {
+        var blogContent = fs.readFileSync(blogSource, 'utf-8');
+        blogContent = blogContent.replace(/\.\.\/(css|js|Resource)\//g, '$1/');
+        fs.writeFileSync(path.join(PUBLIC, 'blog.html'), blogContent);
+    }
+
+    if (fs.existsSync(notFoundSource)) {
+        var notFoundContent = fs.readFileSync(notFoundSource, 'utf-8');
+        notFoundContent = notFoundContent.replace(/\.\.\/(css|js|Resource)\//g, '$1/');
+        fs.writeFileSync(path.join(PUBLIC, '404.html'), notFoundContent);
+    }
+
+    fs.writeFileSync(path.join(PUBLIC, '.nojekyll'), '');
+    console.log('Created GitHub Pages routes: /, /blog.html, /404.html');
+}
+
 console.log('=== BlackGreenStudio Build ===\n');
 
 if (!fs.existsSync(SRC)) {
@@ -138,5 +165,6 @@ copyAssets();
 const assetHashes = collectAssetHashes();
 buildHtml(assetHashes);
 copyRootFiles();
+createGitHubPagesRoutes();
 
 console.log('\n=== Build complete ===');
